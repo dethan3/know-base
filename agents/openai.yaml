@@ -1,0 +1,4 @@
+interface:
+  display_name: "Know-Base"
+  short_description: "Autopilot for markdown knowledge bases"
+  default_prompt: "Use $know-base to ingest raw sources and build a maintained markdown knowledge base."
